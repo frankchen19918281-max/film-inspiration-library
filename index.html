@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0f1012" />
+  <title>拍摄与剪辑灵感库 · Film Inspiration</title>
+  <style>
+    :root {
+      --bg: #0f1012;
+      --surface: #181a1f;
+      --surface-2: #22252c;
+      --border: #2c303a;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --green: #34d399;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .brand h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    .stats {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .stat-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .stat-pill strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Nav Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover { color: var(--text); border-color: #424857; }
+    .tab-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip:hover { color: var(--text); border-color: #4b5263; }
+    .chip.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 240px;
+      flex: 0 1 300px;
+    }
+
+    .search-box input {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-box input:focus { border-color: var(--accent); }
+
+    /* Gallery Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #4b5263;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-thumb {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .card:hover .card-thumb img { transform: scale(1.03); }
+
+    .badge-id {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 16, 18, 0.78);
+      backdrop-filter: blur(8px);
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .badge-duration {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(15, 16, 18, 0.8);
+      backdrop-filter: blur(8px);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #fff;
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+
+    .tag.cat {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .card-summary {
+      font-size: 13.5px;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Playbook & Shotlist Views */
+    .playbook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 18px;
+    }
+
+    .playbook-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .playbook-section h2 {
+      font-size: 16px;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .playbook-item {
+      padding: 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      margin-bottom: 10px;
+    }
+
+    .playbook-item:last-child { margin-bottom: 0; }
+    .playbook-item h3 {
+      font-size: 14.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .playbook-item p { font-size: 13px; color: var(--muted); }
+    .source-link {
+      font-size: 12px;
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* Checklist Panel */
+    .checklist-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+
+    .checklist-card h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      margin-bottom: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: opacity 0.15s ease;
+    }
+
+    .check-item input {
+      margin-top: 4px;
+      accent-color: var(--green);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .check-item.done {
+      opacity: 0.55;
+      text-decoration: line-through;
+    }
+
+    /* Detail Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 32px 16px;
+      overflow-y: auto;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 860px;
+      overflow: hidden;
+      animation: fadeUp 0.2s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .modal-header {
+      padding: 22px 24px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .modal-header h2 { font-size: 21px; line-height: 1.35; }
+    .modal-meta { font-size: 13px; color: var(--muted); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .close-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-content { padding: 22px 24px 28px; display: flex; flex-direction: column; gap: 24px; }
+
+    .core-box {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 14.5px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .keyframes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+      gap: 12px;
+    }
+
+    .keyframe {
+      background: var(--surface-2);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .keyframe img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .keyframe figcaption {
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .tip-list { display: flex; flex-direction: column; gap: 10px; }
+
+    .tip-card {
+      background: var(--surface-2);
+      border-radius: 12px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }
+
+    .tip-card h4 { font-size: 14.5px; margin-bottom: 6px; }
+    .tip-card p { font-size: 13.5px; color: var(--muted); }
+    .tip-card .takeaway {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--accent);
+    }
+
+    .edit-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .edit-list li {
+      background: var(--surface-2);
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      color: #d1d5db;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: #111;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 7px 14px;
+      border-radius: 8px;
+    }
+
+    .hidden { display: none !important; }
+    .empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+
+    /* Projects / My Shooting Video List */
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .project-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .project-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .project-title-row h2 {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .status-badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .project-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .progress-wrap {
+      min-width: 190px;
+      text-align: right;
+    }
+
+    .progress-text {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .progress-text strong { color: var(--green); }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--green);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .project-meta-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .info-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: #d1d5db;
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--accent);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .act-block {
+      margin-bottom: 20px;
+    }
+
+    .act-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .act-header h3 {
+      font-size: 15.5px;
+      color: var(--text);
+    }
+
+    .act-mood {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .shot-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin-bottom: 9px;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+
+    .shot-row:hover { border-color: #424857; }
+    .shot-row.done { opacity: 0.55; }
+    .shot-row.done .shot-title-text { text-decoration: line-through; }
+
+    .shot-row input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: var(--green);
+      width: 17px;
+      height: 17px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .shot-body { flex: 1; }
+
+    .shot-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .shot-code {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--bg);
+      background: var(--accent);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .shot-title-text {
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .shot-pill {
+      font-size: 11.5px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .shot-action {
+      font-size: 13.5px;
+      color: #d1d5db;
+      margin-bottom: 6px;
+    }
+
+    .shot-refs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .ref-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .ref-btn:hover { background: var(--accent); color: #111; }
+
+    /* Mobile Optimization (<= 640px) */
+    @media (max-width: 640px) {
+      body {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .container {
+        padding: 16px 14px calc(86px + env(safe-area-inset-bottom, 0px));
+      }
+
+      header {
+        gap: 10px;
+        padding-bottom: 14px;
+        margin-bottom: 14px;
+      }
+
+      .brand h1 {
+        font-size: 20px;
+      }
+
+      .brand p {
+        font-size: 12.5px;
+      }
+
+      .stats {
+        width: 100%;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .stat-pill {
+        font-size: 12px;
+        padding: 4px 10px;
+      }
+
+      /* Sticky Bottom Navigation Bar for Thumb Reach */
+      .tabs {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 90;
+        margin: 0;
+        padding: 8px 10px calc(10px + env(safe-area-inset-bottom, 0px));
+        background: rgba(15, 16, 18, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid var(--border);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+      }
+
+      .tab-btn {
+        padding: 8px 4px;
+        font-size: 12px;
+        text-align: center;
+        border-radius: 10px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      /* Single-row Horizontal Scrollable Filter Chips */
+      .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin-bottom: 16px;
+      }
+
+      .filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+
+      .filters::-webkit-scrollbar { display: none; }
+
+      .chip {
+        flex-shrink: 0;
+        padding: 7px 14px;
+        font-size: 13px;
+      }
+
+      .search-box {
+        min-width: 100%;
+        flex: 1 1 auto;
+      }
+
+      .search-box input {
+        padding: 11px 14px;
+        font-size: 15px;
+      }
+
+      .grid,
+      .playbook-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .card-body { padding: 14px; }
+      .card-title { font-size: 16px; }
+
+      /* Project Script Card on Mobile */
+      .project-card {
+        padding: 16px 14px;
+        border-radius: 16px;
+      }
+
+      .project-title-row h2 {
+        font-size: 17px;
+      }
+
+      .progress-wrap {
+        width: 100%;
+        text-align: left;
+      }
+
+      .shot-row {
+        padding: 13px 12px;
+        gap: 11px;
+      }
+
+      .shot-row input[type="checkbox"],
+      .check-item input {
+        width: 22px;
+        height: 22px;
+        margin-top: 1px;
+      }
+
+      .shot-action {
+        font-size: 13.5px;
+        line-height: 1.55;
+      }
+
+      .ref-btn {
+        padding: 5px 10px;
+        font-size: 12px;
+      }
+
+      /* Full-screen Sheet Modal on Mobile */
+      .modal-backdrop {
+        padding: 0;
+        align-items: flex-end;
+      }
+
+      .modal {
+        border-radius: 18px 18px 0 0;
+        max-height: 92vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .modal-header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: rgba(24, 26, 31, 0.96);
+        backdrop-filter: blur(10px);
+        padding: 16px;
+      }
+
+      .modal-header h2 { font-size: 17px; }
+      .modal-content { padding: 16px; gap: 18px; }
+
+      .keyframes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+
+      .keyframe figcaption {
+        font-size: 11px;
+        padding: 6px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>🎬 拍摄与剪辑灵感库</h1>
+        <p>把随手点赞的 ins 好片，沉淀为可复用的旅拍 · 亲子 · 剪辑方法论</p>
+      </div>
+      <div class="stats">
+        <div class="stat-pill">已收录 <strong id="stat-count">0</strong> 条灵感</div>
+        <div class="stat-pill">我的脚本 <strong id="stat-projects">0</strong> 个</div>
+        <div class="stat-pill">更新于 <strong id="stat-date">-</strong></div>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-view="gallery">🎬 灵感库</button>
+      <button class="tab-btn" data-view="projects">📋 拍摄脚本</button>
+      <button class="tab-btn" data-view="playbook">🧠 套路库</button>
+      <button class="tab-btn" data-view="shotlist">✅ 清单</button>
+    </div>
+
+    <!-- Gallery View -->
+    <section id="view-gallery">
+      <div class="toolbar">
+        <div class="filters" id="filter-chips"></div>
+        <div class="search-box">
+          <input id="search-input" type="text" placeholder="搜索关键词（如：仰拍、海边、原声…）" />
+        </div>
+      </div>
+      <div class="grid" id="cards-grid"></div>
+    </section>
+
+    <!-- My Shooting Video List View -->
+    <section id="view-projects" class="hidden">
+      <div id="projects-container"></div>
+    </section>
+
+    <!-- Playbook View -->
+    <section id="view-playbook" class="hidden">
+      <div class="playbook-grid" id="playbook-grid"></div>
+    </section>
+
+    <!-- Shotlist View -->
+    <section id="view-shotlist" class="hidden">
+      <div id="shotlist-container"></div>
+    </section>
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <h2 id="m-title"></h2>
+          <div class="modal-meta" id="m-meta"></div>
+        </div>
+        <button class="close-btn" id="m-close" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-content" id="m-content"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    const data = window.INSPIRATION_DATA || { clips: [], playbook: [], projects: [] };
+    let activeTag = "全部";
+    let searchQuery = "";
+
+    const storageKey = "film_inspiration_checks_v1";
+    const getChecks = () => JSON.parse(localStorage.getItem(storageKey) || "{}");
+    const saveChecks = (obj) => localStorage.setItem(storageKey, JSON.stringify(obj));
+
+    document.getElementById("stat-count").textContent = data.clips.length;
+    document.getElementById("stat-projects").textContent = (data.projects || []).length;
+    document.getElementById("stat-date").textContent = data.updatedAt || "-";
+
+    // Collect all unique tags
+    const allTags = ["全部"];
+    data.clips.forEach((c) => {
+      [...(c.categories || []), ...(c.techniques || [])].forEach((t) => {
+        if (!allTags.includes(t)) allTags.push(t);
+      });
+    });
+
+    function renderFilters() {
+      const el = document.getElementById("filter-chips");
+      el.innerHTML = allTags
+        .map(
+          (t) =>
+            `<button class="chip ${t === activeTag ? "active" : ""}" data-tag="${t}">${t}</button>`
+        )
+        .join("");
+      el.querySelectorAll(".chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTag = btn.dataset.tag;
+          renderFilters();
+          renderCards();
+        });
+      });
+    }
+
+    function stars(n) {
+      return "★".repeat(n) + "☆".repeat(Math.max(0, 5 - n));
+    }
+
+    function renderCards() {
+      const grid = document.getElementById("cards-grid");
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = data.clips.filter((c) => {
+        const tags = [...(c.categories || []), ...(c.techniques || [])];
+        const tagOk = activeTag === "全部" || tags.includes(activeTag);
+        const text = [
+          c.title,
+          c.summary,
+          c.creator,
+          c.music,
+          ...tags,
+          ...(c.shootingTips || []).map((s) => s.title + s.detail + s.takeaway),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return tagOk && (!q || text.includes(q));
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty">没有找到匹配的灵感卡片</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (c) => `
+          <article class="card" data-id="${c.id}">
+            <div class="card-thumb">
+              <img src="${c.cover}" alt="${c.title}" loading="lazy" />
+              <span class="badge-id">#${c.id}</span>
+              <span class="badge-duration">${c.duration}</span>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                ${(c.categories || []).map((t) => `<span class="tag cat">${t}</span>`).join("")}
+                ${(c.techniques || []).slice(0, 3).map((t) => `<span class="tag">${t}</span>`).join("")}
+              </div>
+              <h3 class="card-title">${c.title}</h3>
+              <p class="card-summary">${c.summary}</p>
+              <div class="card-footer">
+                <span>${c.creator}</span>
+                <span>难度 ${stars(c.difficulty || 2)}</span>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      grid.querySelectorAll(".card").forEach((card) => {
+        card.addEventListener("click", () => openModal(card.dataset.id));
+      });
+    }
+
+    function renderPlaybook() {
+      const el = document.getElementById("playbook-grid");
+      el.innerHTML = (data.playbook || [])
+        .map(
+          (sec) => `
+          <div class="playbook-section">
+            <h2>${sec.group}</h2>
+            ${sec.items
+              .map(
+                (it) => `
+              <div class="playbook-item">
+                <h3>
+                  <span>${it.name}</span>
+                  <span class="source-link" data-open="${it.sourceId}">来源 #${it.sourceId} →</span>
+                </h3>
+                <p>${it.desc}</p>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        `
+        )
+        .join("");
+
+      el.querySelectorAll("[data-open]").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.dataset.open));
+      });
+    }
+
+    function renderShotlist() {
+      const checks = getChecks();
+      const el = document.getElementById("shotlist-container");
+      el.innerHTML = data.clips
+        .map(
+          (c) => `
+          <div class="checklist-card">
+            <h3>
+              <span>#${c.id} · ${c.title}</span>
+              <span class="source-link" data-open="${c.id}">查看拆片 →</span>
+            </h3>
+            ${(c.checklist || [])
+              .map((item, idx) => {
+                const key = `${c.id}_${idx}`;
+                const checked = !!checks[key];
+                return `
+                  <label class="check-item ${checked ? "done" : ""}">
+                    <input type="checkbox" data-key="${key}" ${checked ? "checked" : ""} />
+                    <span>${item}</span>
+                  </label>
+                `;
+              })
+              .join("")}
+          </div>
+        `
+        )
+        .join("");
+
+      el.querySelectorAll("input[type=checkbox]").forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const state = getChecks();
+          state[cb.dataset.key] = cb.checked;
+          saveChecks(state);
+          cb.closest(".check-item").classList.toggle("done", cb.checked);
+        });
+      });
+
+      el.querySelectorAll("[data-open]").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.dataset.open));
+      });
+    }
+
+    function openModal(id) {
+      const c = data.clips.find((x) => x.id === id);
+      if (!c) return;
+      const checks = getChecks();
+
+      document.getElementById("m-title").textContent = `#${c.id} · ${c.title}`;
+      document.getElementById("m-meta").innerHTML = `
+        <span>创作者：${c.creator}</span>
+        <span>时长：${c.duration}</span>
+        <span>BGM：${c.music}</span>
+        <span>难度：${stars(c.difficulty || 2)}</span>
+        <a class="btn-primary" href="${c.url}" target="_blank" rel="noopener">打开原片 ↗</a>
+      `;
+
+      document.getElementById("m-content").innerHTML = `
+        <div class="core-box"><strong>💡 一句话核心：</strong>${c.summary}</div>
+
+        <div>
+          <div class="section-title">🖼️ 关键画面分镜</div>
+          <div class="keyframes-grid">
+            ${(c.keyframes || [])
+              .map(
+                (kf) => `
+              <figure class="keyframe">
+                <img src="${kf.src}" alt="${kf.label}" />
+                <figcaption>${kf.label}</figcaption>
+              </figure>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">🎥 拍摄思路拆解</div>
+          <div class="tip-list">
+            ${(c.shootingTips || [])
+              .map(
+                (t) => `
+              <div class="tip-card">
+                <h4>${t.title}</h4>
+                <p>${t.detail}</p>
+                <div class="takeaway">✨ 偷师点：${t.takeaway}</div>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">✂️ 剪辑与视觉风格偷师</div>
+          <ul class="edit-list">
+            ${(c.editingNotes || []).map((n) => `<li>• ${n}</li>`).join("")}
+          </ul>
+        </div>
+
+        <div>
+          <div class="section-title">📋 下次出门可直接抄的拍摄清单（自动保存勾选）</div>
+          ${(c.checklist || [])
+            .map((item, idx) => {
+              const key = `${c.id}_${idx}`;
+              const checked = !!checks[key];
+              return `
+                <label class="check-item ${checked ? "done" : ""}">
+                  <input type="checkbox" data-mkey="${key}" ${checked ? "checked" : ""} />
+                  <span>${item}</span>
+                </label>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+
+      document.querySelectorAll("[data-mkey]").forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const state = getChecks();
+          state[cb.dataset.mkey] = cb.checked;
+          saveChecks(state);
+          cb.closest(".check-item").classList.toggle("done", cb.checked);
+          renderShotlist();
+        });
+      });
+
+      document.getElementById("modal-backdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modal-backdrop").classList.remove("open");
+    }
+
+    document.getElementById("m-close").addEventListener("click", closeModal);
+    document.getElementById("modal-backdrop").addEventListener("click", (e) => {
+      if (e.target.id === "modal-backdrop") closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeModal();
+    });
+
+    function renderProjects() {
+      const el = document.getElementById("projects-container");
+      const projects = data.projects || [];
+      if (!projects.length) {
+        el.innerHTML = `<div class="empty">还没有拍摄脚本，告诉我你的下次出行场景即可生成！</div>`;
+        return;
+      }
+
+      const checks = getChecks();
+
+      el.innerHTML = projects
+        .map((p) => {
+          const allShots = (p.acts || []).flatMap((a) => a.shots || []);
+          const doneCount = allShots.filter((s) => !!checks[`proj_${p.id}_${s.code}`]).length;
+          const pct = allShots.length ? Math.round((doneCount / allShots.length) * 100) : 0;
+
+          return `
+            <article class="project-card">
+              <div class="project-header">
+                <div>
+                  <div class="project-title-row">
+                    <span class="shot-code">${p.id}</span>
+                    <h2>${p.title}</h2>
+                    <span class="status-badge">${p.status || "待拍摄"}</span>
+                  </div>
+                  <div class="project-meta">
+                    <span>📅 ${p.date}</span>
+                    <span>📍 ${p.location}</span>
+                    <span>⏱️ 目标时长：${p.targetDuration}</span>
+                  </div>
+                </div>
+                <div class="progress-wrap">
+                  <div class="progress-text">已拍 <strong>${doneCount} / ${allShots.length}</strong> 镜（${pct}%）</div>
+                  <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+                </div>
+              </div>
+
+              <div class="core-box" style="margin-bottom:16px;">${p.summary}</div>
+
+              <div class="project-meta-boxes">
+                <div class="info-box"><strong>📷 器材与画幅建议</strong>${p.gearNote}</div>
+                <div class="info-box"><strong>🎵 配乐与声音方向</strong>${p.bgmVibe}</div>
+              </div>
+
+              ${(p.acts || [])
+                .map(
+                  (act) => `
+                  <div class="act-block">
+                    <div class="act-header">
+                      <h3>${act.name}</h3>
+                      <span class="act-mood">${act.mood}</span>
+                    </div>
+                    ${(act.shots || [])
+                      .map((s) => {
+                        const key = `proj_${p.id}_${s.code}`;
+                        const checked = !!checks[key];
+                        return `
+                          <div class="shot-row ${checked ? "done" : ""}">
+                            <input type="checkbox" data-pkey="${key}" ${checked ? "checked" : ""} />
+                            <div class="shot-body">
+                              <div class="shot-top">
+                                <span class="shot-code">${s.code}</span>
+                                <span class="shot-title-text">${s.title}</span>
+                                <span class="shot-pill">${s.framing}</span>
+                                <span class="shot-pill">约 ${s.duration}</span>
+                              </div>
+                              <div class="shot-action">${s.action}</div>
+                              <div class="shot-refs">
+                                <span style="font-size:11.5px;color:var(--muted);">参考灵感：</span>
+                                ${(s.refs || [])
+                                  .map(
+                                    (rid) =>
+                                      `<button class="ref-btn" type="button" data-open="${rid}">#${rid} 查看原片拆解 ↗</button>`
+                                  )
+                                  .join("")}
+                              </div>
+                            </div>
+                          </div>
+                        `;
+                      })
+                      .join("")}
+                  </div>
+                `
+                )
+                .join("")}
+
+              <div>
+                <div class="section-title">✂️ 后期剪辑速查</div>
+                <ul class="edit-list">
+                  ${(p.editTips || []).map((t) => `<li>• ${t}</li>`).join("")}
+                </ul>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      el.querySelectorAll("[data-pkey]").forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const state = getChecks();
+          state[cb.dataset.pkey] = cb.checked;
+          saveChecks(state);
+          renderProjects();
+        });
+      });
+
+      el.querySelectorAll("[data-open]").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.dataset.open));
+      });
+    }
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const view = btn.dataset.view;
+        ["gallery", "projects", "playbook", "shotlist"].forEach((v) => {
+          document.getElementById(`view-${v}`).classList.toggle("hidden", v !== view);
+        });
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderCards();
+    });
+
+    renderFilters();
+    renderCards();
+    renderProjects();
+    renderPlaybook();
+    renderShotlist();
+  </script>
+</body>
+</html>
