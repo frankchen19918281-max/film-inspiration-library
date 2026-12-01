@@ -9,6 +9,7 @@
 * **一低一高反差机位**（来源 [#001](clips/001-six-easy-ways-family-moments.md)）：每次外出至少刻意补拍 1 个**贴地仰拍**（镜头朝天、草丛/花做前景框）+ 1 个**高位俯拍**（角落俯瞰互动全景）。
 * **框架构图（Frame-within-a-frame）**（来源 [#003](clips/003-cusco-peru-16mm-travel-film.md)）：多利用拱门、门窗、栏杆做暗色前景框拍人物或城景，立刻拉出电影纵深感。
 * **街头自然前景遮挡（In-camera Wipe）**（来源 [#003](clips/003-cusco-peru-16mm-travel-film.md)）：架稳机位等车辆或行人贴着镜头快速划过，用自然动态模糊做转场，比后期特效高级得多。
+* **静态建筑必等“移动小人”入画**（来源 [#006](clips/006-copenhagen-osmo-pocket-symmetry.md) / [#007](clips/007-antigua-guatemala-30s-travel-film.md)）：拍大门、广场或街景框架时，耐心等路人或骑行者穿过中心，立刻补足比例尺与生命力。
 
 ## 二、剪辑结构与节奏招式
 * **大动 → 极静（景别反差）**（来源 [#001](clips/001-six-easy-ways-family-moments.md)）：动态奔跑的中全景后面，直接切浅景深极近特写（小手、眼睛），情绪张力拉满。
@@ -19,6 +20,8 @@
 * **16mm 胶片遮罩统一多机位质感**（来源 [#003](clips/003-cusco-peru-16mm-travel-film.md)）：微单、无人机、运动相机 POV 混剪容易割裂，套一层 4:3 圆角 16mm 胶片黑框 + 颗粒与主色调串联，瞬间融为一体。
 * **三段式文案反转（Rule of Three）**（来源 [#004](clips/004-charge-yourself-visual-metaphor.md)）：固定第一行关键词（如 `Charge`），前两镜铺垫日常动作，转折镜故意删掉第二行停顿 1 秒，第三拍切入情绪大反转。
 * **空间与色温双重反差 + 背影代入**（来源 [#004](clips/004-charge-yourself-visual-metaphor.md)）：从局促昏暗的室内特写/工位背影，骤然切到开阔通透的自然远景背影，不露脸反而让观众代入感最强。
+* **慢节奏中段唯一一次横向甩镜**（来源 [#006](clips/006-copenhagen-osmo-pocket-symmetry.md)）：在稳重的建筑/风景推进片中段插入一次高速横向甩镜（Whip-Pan），顺势切换节奏与情绪。
+* **30 秒三幕式旅拍 + 杂志感三标题**（来源 [#007](clips/007-antigua-guatemala-30s-travel-film.md)）：用“小号宽字距眉标 + 大号白色斜体衬线主词”串联「地标开场 → 特色文化/美食 → 震撼奇观/日落高潮」三幕。
 
 ## 三、亲子情绪引导招式
 * **游戏化替代摆拍**（来源 [#001](clips/001-six-easy-ways-family-moments.md)）：用赛跑、抛球、捉迷藏替代“看镜头笑”，专注抓拍动作过程。
