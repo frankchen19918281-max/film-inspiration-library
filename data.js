@@ -1,5 +1,5 @@
 window.INSPIRATION_DATA = {
-  updatedAt: "2026-12-01",
+  updatedAt: "2026-12-03",
   clips: [
     {
       id: "001",
@@ -514,6 +514,66 @@ window.INSPIRATION_DATA = {
         "把全行程最震撼的日落、夜景或山顶留到最后 8 秒，配第三句高亮关键词收尾",
       ],
     },
+    {
+      id: "008",
+      title: "把普通日常拍出故事感的 5 个简单方法",
+      dateAdded: "2026-12-03",
+      source: "Instagram Reel",
+      url: "https://www.instagram.com/reel/Df7lIPciOPS/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==",
+      creator: "@simeonkraeft",
+      duration: "44s",
+      music: "原创音频",
+      categories: ["旅拍", "剪辑技术", "亲子"],
+      techniques: ["画面对比 Contrast", "环境音叙事", "由外入内 Outside In", "细节特写", "人情味抓拍"],
+      difficulty: 2,
+      cover: "assets/008/shot_1_intro.png",
+      summary:
+        "人眼不会注意“事物本身”，人眼只注意“差异”。用长焦同框对比（快慢/新旧）+ 每地多录 20 秒环境音 + 由外入内 + 细节特写 + 忘记镜头的真实人情味，把普通日常拍出电影故事感。",
+      keyframes: [
+        {
+          src: "assets/008/shot_1_intro.png",
+          label: "0:02 · 奈良樱花小鹿逆光开场，衬线+手写双层排版",
+        },
+      ],
+      shootingTips: [
+        {
+          title: "1. Contrast in shots（画面对比：快慢 / 新旧）",
+          detail:
+            "前景暖灯慢步老人对比高架疾驰电车；香港复古天星小轮对比现代维港摩天大楼，用长焦把两层压在同一框。",
+          takeaway: "站远一点用长焦，专门找“老 vs 新”或“静 vs 动”同框。",
+        },
+        {
+          title: "2. Listen closer（声音对比：20 秒环境音）",
+          detail:
+            "下北泽街头骑行镜头直观对比 Before（无环境音）和 After（垫入 20 秒现场环境音 + 微妙音效）。",
+          takeaway: "人对声音的反应比画面更快！每个地点务必多录 20 秒纯环境音。",
+        },
+        {
+          title: "3. Outside in（由外入内）",
+          detail:
+            "先从码头外部拍亮灯的天星小轮建立空间，下一镜立刻切进船舱内部透过木窗看乘客神态。",
+          takeaway: "外部镜头让观众“看懂”，内部镜头让观众“有共鸣”。",
+        },
+        {
+          title: "4. Close up & Human touch（细节特写 + 忘记镜头的瞬间）",
+          detail:
+            "浴室光影、榻榻米斜阳、手绘陶杯特写；以及路边专注做小吃的老爷爷、富士山下的便利店员。",
+          takeaway: "放慢脚步拍别人忽略的小细节，并抓拍人物忘记镜头时的真实瞬间。",
+        },
+      ],
+      editingNotes: [
+        "章节感双层排版：白色大字主词 + 手写斜体副词 + 底部金句解释原理，像电影教科书。",
+        "Before / After 声音对比演示：用闪白或硬切直接展示“加环境音前后”的质感差异。",
+        "4:3 暖棕青橙胶片调色 + 柔和逆光晕染，全片情绪统一克制。",
+      ],
+      checklist: [
+        "找 1 组长焦同框对比（如老街人影+电车、古建筑+现代建筑）",
+        "每个新地点多录 20 秒纯环境音，后期铺在音轨底层",
+        "拍 1 组“由外入内”两镜组合（外部全貌 → 内部人物与细节）",
+        "拍 3 个微小的光影/手部触碰特写",
+        "抓拍 2 个“忘记镜头”的真实瞬间（孩子专注玩耍/路边手艺人）",
+      ],
+    },
   ],
   playbook: [
     {
@@ -543,6 +603,16 @@ window.INSPIRATION_DATA = {
           name: "静态建筑必等“移动小人”入画",
           sourceId: "006",
           desc: "拍大门、广场或街景框架时，耐心等路人或骑行者穿过中心，立刻补足比例尺与生命力。",
+        },
+        {
+          name: "长焦同框对比（快/慢 & 新/旧）",
+          sourceId: "008",
+          desc: "用长焦镜头压缩空间，把“静止/复古前景”和“疾驰/现代背景”拉进同一画面，人眼天然会被反差吸引。",
+        },
+        {
+          name: "由外入内两镜组合（Outside In）",
+          sourceId: "008",
+          desc: "先拍 1 镜外部全貌让观众“看懂在哪”，再切进内部拍人物与光影让观众“身临其境”。",
         },
       ],
     },

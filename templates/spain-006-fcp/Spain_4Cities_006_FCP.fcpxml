@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.12">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080"/>
+    <effect id="r_smear" name="Smear" uid=".../Transitions.localized/Movements.localized/Smear.localized/Smear.motr"/>
+    <effect id="r_push" name="Push" uid=".../Transitions.localized/Movements.localized/Push.localized/Push.motr"/>
+    <asset id="r_sfx_amb" name="sfx_ambient_breeze.wav" start="0s" duration="528/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-fcp/sfx_ambient_breeze.wav"/>
+    </asset>
+    <asset id="r_sfx_whoosh" name="sfx_whip_whoosh.wav" start="0s" duration="19/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-fcp/sfx_whip_whoosh.wav"/>
+    </asset>
+    <asset id="r_img_1" name="01_暗室对称拱窗剪影.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/01_%E6%9A%97%E5%AE%A4%E5%AF%B9%E7%A7%B0%E6%8B%B1%E7%AA%97%E5%89%AA%E5%BD%B1.png"/>
+    </asset>
+    <asset id="r_img_2" name="02_阳光斜打立面树影.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/02_%E9%98%B3%E5%85%89%E6%96%9C%E6%89%93%E7%AB%8B%E9%9D%A2%E6%A0%91%E5%BD%B1.png"/>
+    </asset>
+    <asset id="r_img_3" name="03_建筑几何斜角光影.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/03_%E5%BB%BA%E7%AD%91%E5%87%A0%E4%BD%95%E6%96%9C%E8%A7%92%E5%85%89%E5%BD%B1.png"/>
+    </asset>
+    <asset id="r_img_4" name="04_低角度移动细节特写.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/04_%E4%BD%8E%E8%A7%92%E5%BA%A6%E7%A7%BB%E5%8A%A8%E7%BB%86%E8%8A%82%E7%89%B9%E5%86%99.png"/>
+    </asset>
+    <asset id="r_img_5" name="05_暗门框景行人交错.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/05_%E6%9A%97%E9%97%A8%E6%A1%86%E6%99%AF%E8%A1%8C%E4%BA%BA%E4%BA%A4%E9%94%99.png"/>
+    </asset>
+    <asset id="r_img_6" name="06_低角度仰拍圆塔蓝天.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/06_%E4%BD%8E%E8%A7%92%E5%BA%A6%E4%BB%B0%E6%8B%8D%E5%9C%86%E5%A1%94%E8%93%9D%E5%A4%A9.png"/>
+    </asset>
+    <asset id="r_img_7" name="07_对称仰拍高耸建筑.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/07_%E5%AF%B9%E7%A7%B0%E4%BB%B0%E6%8B%8D%E9%AB%98%E8%80%B8%E5%BB%BA%E7%AD%91.png"/>
+    </asset>
+    <asset id="r_img_8" name="08_前景剪影仰拍穹顶.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/08_%E5%89%8D%E6%99%AF%E5%89%AA%E5%BD%B1%E4%BB%B0%E6%8B%8D%E7%A9%B9%E9%A1%B6.png"/>
+    </asset>
+    <asset id="r_img_9" name="09_运河或街道纵深中景.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/09_%E8%BF%90%E6%B2%B3%E6%88%96%E8%A1%97%E9%81%93%E7%BA%B5%E6%B7%B1%E4%B8%AD%E6%99%AF.png"/>
+    </asset>
+    <asset id="r_img_10" name="10_对称门亭中轴推进.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/10_%E5%AF%B9%E7%A7%B0%E9%97%A8%E4%BA%AD%E4%B8%AD%E8%BD%B4%E6%8E%A8%E8%BF%9B.png"/>
+    </asset>
+    <asset id="r_img_11" name="11_阳光彩色街区正面.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/11_%E9%98%B3%E5%85%89%E5%BD%A9%E8%89%B2%E8%A1%97%E5%8C%BA%E6%AD%A3%E9%9D%A2.png"/>
+    </asset>
+    <asset id="r_img_12" name="12_广场雕像与路人走过.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/12_%E5%B9%BF%E5%9C%BA%E9%9B%95%E5%83%8F%E4%B8%8E%E8%B7%AF%E4%BA%BA%E8%B5%B0%E8%BF%87.png"/>
+    </asset>
+    <asset id="r_img_13" name="13_横向高速甩镜.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/13_%E6%A8%AA%E5%90%91%E9%AB%98%E9%80%9F%E7%94%A9%E9%95%9C.png"/>
+    </asset>
+    <asset id="r_img_14" name="14_低角度桥梁侧跟拍.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/14_%E4%BD%8E%E8%A7%92%E5%BA%A6%E6%A1%A5%E6%A2%81%E4%BE%A7%E8%B7%9F%E6%8B%8D.png"/>
+    </asset>
+    <asset id="r_img_15" name="15_逆光星芒剪影.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/15_%E9%80%86%E5%85%89%E6%98%9F%E8%8A%92%E5%89%AA%E5%BD%B1.png"/>
+    </asset>
+    <asset id="r_img_16" name="16_山脊线人物剪影.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/16_%E5%B1%B1%E8%84%8A%E7%BA%BF%E4%BA%BA%E7%89%A9%E5%89%AA%E5%BD%B1.png"/>
+    </asset>
+    <asset id="r_img_17" name="17_复古大厅一点透视.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/17_%E5%A4%8D%E5%8F%A4%E5%A4%A7%E5%8E%85%E4%B8%80%E7%82%B9%E9%80%8F%E8%A7%86.png"/>
+    </asset>
+    <asset id="r_img_18" name="18_高角度水面划船.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/18_%E9%AB%98%E8%A7%92%E5%BA%A6%E6%B0%B4%E9%9D%A2%E5%88%92%E8%88%B9.png"/>
+    </asset>
+    <asset id="r_img_19" name="19_现代冷调中庭俯瞰.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/19_%E7%8E%B0%E4%BB%A3%E5%86%B7%E8%B0%83%E4%B8%AD%E5%BA%AD%E4%BF%AF%E7%9E%B0.png"/>
+    </asset>
+    <asset id="r_img_20" name="20_极简屋顶或弧面人物.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/20_%E6%9E%81%E7%AE%80%E5%B1%8B%E9%A1%B6%E6%88%96%E5%BC%A7%E9%9D%A2%E4%BA%BA%E7%89%A9.png"/>
+    </asset>
+    <asset id="r_img_21" name="21_水面晃动建筑倒影.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/21_%E6%B0%B4%E9%9D%A2%E6%99%83%E5%8A%A8%E5%BB%BA%E7%AD%91%E5%80%92%E5%BD%B1.png"/>
+    </asset>
+    <asset id="r_img_22" name="22_黄金时段水岸全景收尾.png" start="0s" duration="0s" hasVideo="1" format="r1">
+      <media-rep kind="original-media" src="file:///Users/frank/Downloads/07%20AI%20skill/film-inspiration-library/templates/spain-006-jianying/22_%E9%BB%84%E9%87%91%E6%97%B6%E6%AE%B5%E6%B0%B4%E5%B2%B8%E5%85%A8%E6%99%AF%E6%94%B6%E5%B0%BE.png"/>
+    </asset>
+  </resources>
+  <library>
+    <event name="Spain #006 FCP Template">
+      <project name="Spain_4Cities_006_Exact_22Shots">
+        <sequence format="r1" duration="538/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+          <video ref="r_img_1" offset="0/24s" name="01_暗室对称拱窗剪影.png" start="0s" duration="44/24s">
+            <asset-clip ref="r_sfx_amb" lane="-1" offset="0s" name="环境微风海浪底噪 (-16dB)" start="0s" duration="528/24s" audioRole="effects">
+              <adjust-volume amount="-16dB"/>
+            </asset-clip>
+            <marker start="0s" duration="1/24s" value="镜01｜暗室对称拱窗剪影推进（圣家堂）"/>
+          </video>
+          <video ref="r_img_2" offset="44/24s" name="02_阳光斜打立面树影.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜02｜午后斜阳外墙与树影（高迪/塞维利亚）"/>
+          </video>
+          <video ref="r_img_3" offset="64/24s" name="03_建筑几何斜角光影.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜03｜阳光切割墙面几何线条"/>
+          </video>
+          <video ref="r_img_4" offset="84/24s" name="04_低角度移动细节特写.png" start="0s" duration="16/24s">
+            <marker start="0s" duration="1/24s" value="镜04｜贴地动态细节特写（单车轮/脚步）"/>
+          </video>
+          <video ref="r_img_5" offset="100/24s" name="05_暗门框景行人交错.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜05｜阴影门框框住街景+路人穿过"/>
+          </video>
+          <video ref="r_img_6" offset="124/24s" name="06_低角度仰拍圆塔蓝天.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜06｜低角度仰拍塔楼与蓝天"/>
+          </video>
+          <video ref="r_img_7" offset="144/24s" name="07_对称仰拍高耸建筑.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜07｜极端对称仰拍建筑正立面"/>
+          </video>
+          <video ref="r_img_8" offset="164/24s" name="08_前景剪影仰拍穹顶.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜08｜前景两人剪影仰拍地标/新桥"/>
+          </video>
+          <video ref="r_img_9" offset="188/24s" name="09_运河或街道纵深中景.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜09｜水面小船或街道纵深中景"/>
+          </video>
+          <video ref="r_img_10" offset="212/24s" name="10_对称门亭中轴推进.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜10｜对称门柱中轴稳步前推"/>
+          </video>
+          <video ref="r_img_11" offset="236/24s" name="11_阳光彩色街区正面.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜11｜阳光下彩色建筑正面中景"/>
+          </video>
+          <video ref="r_img_12" offset="260/24s" name="12_广场雕像与路人走过.png" start="0s" duration="22/24s">
+            <marker start="0s" duration="1/24s" value="镜12｜广场雕像+前景路人走过"/>
+          </video>
+          <transition name="Smear" offset="279/24s" duration="6/24s">
+            <filter-video ref="r_smear" name="Smear"/>
+          </transition>
+          <video ref="r_img_13" offset="282/24s" name="13_横向高速甩镜.png" start="0s" duration="18/24s">
+            <asset-clip ref="r_sfx_whoosh" lane="-2" offset="0s" name="甩镜 Whoosh 音效" start="0s" duration="19/24s" audioRole="effects">
+              <adjust-volume amount="-6dB"/>
+            </asset-clip>
+            <marker start="0s" duration="1/24s" value="镜13｜全片唯一一次横向高速甩镜 Whip-Pan"/>
+          </video>
+          <transition name="Push" offset="297/24s" duration="6/24s">
+            <filter-video ref="r_push" name="Push"/>
+          </transition>
+          <video ref="r_img_14" offset="300/24s" name="14_低角度桥梁侧跟拍.png" start="0s" duration="22/24s">
+            <marker start="0s" duration="1/24s" value="镜14｜低角度仰拍骑行或滑板"/>
+          </video>
+          <video ref="r_img_15" offset="322/24s" name="15_逆光星芒剪影.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜15｜逆光太阳星芒穿透剪影"/>
+          </video>
+          <video ref="r_img_16" offset="342/24s" name="16_山脊线人物剪影.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜16｜夕阳地平线人物剪影"/>
+          </video>
+          <video ref="r_img_17" offset="362/24s" name="17_复古大厅一点透视.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜17｜暖色复古大厅一点透视前推"/>
+          </video>
+          <video ref="r_img_18" offset="386/24s" name="18_高角度水面划船.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜18｜高角度深蓝水面划船"/>
+          </video>
+          <video ref="r_img_19" offset="410/24s" name="19_现代冷调中庭俯瞰.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜19｜老暖硬切现代冷调空间俯瞰"/>
+          </video>
+          <video ref="r_img_20" offset="434/24s" name="20_极简屋顶或弧面人物.png" start="0s" duration="20/24s">
+            <marker start="0s" duration="1/24s" value="镜20｜极简几何弧面+人物拍照"/>
+          </video>
+          <video ref="r_img_21" offset="454/24s" name="21_水面晃动建筑倒影.png" start="0s" duration="24/24s">
+            <marker start="0s" duration="1/24s" value="镜21｜低头拍水面晃动彩色倒影"/>
+          </video>
+          <video ref="r_img_22" offset="478/24s" name="22_黄金时段水岸全景收尾.png" start="0s" duration="60/24s">
+            <marker start="0s" duration="1/24s" value="镜22｜黄金时段水岸与船只收尾"/>
+          </video>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

@@ -10,6 +10,8 @@
 * **框架构图（Frame-within-a-frame）**（来源 [#003](clips/003-cusco-peru-16mm-travel-film.md)）：多利用拱门、门窗、栏杆做暗色前景框拍人物或城景，立刻拉出电影纵深感。
 * **街头自然前景遮挡（In-camera Wipe）**（来源 [#003](clips/003-cusco-peru-16mm-travel-film.md)）：架稳机位等车辆或行人贴着镜头快速划过，用自然动态模糊做转场，比后期特效高级得多。
 * **静态建筑必等“移动小人”入画**（来源 [#006](clips/006-copenhagen-osmo-pocket-symmetry.md) / [#007](clips/007-antigua-guatemala-30s-travel-film.md)）：拍大门、广场或街景框架时，耐心等路人或骑行者穿过中心，立刻补足比例尺与生命力。
+* **长焦同框对比（快/慢 & 新/旧）**（来源 [#008](clips/008-five-ways-storytelling.md)）：用长焦镜头压缩空间，把“静止/复古前景”和“疾驰/现代背景”拉进同一画面，人眼天然会被这种反差吸引。
+* **由外入内两镜组合（Outside In）**（来源 [#008](clips/008-five-ways-storytelling.md)）：先拍 1 镜外部全貌让观众“看懂在哪”，再切进内部拍人物与光影让观众“身临其境”。
 
 ## 二、剪辑结构与节奏招式
 * **大动 → 极静（景别反差）**（来源 [#001](clips/001-six-easy-ways-family-moments.md)）：动态奔跑的中全景后面，直接切浅景深极近特写（小手、眼睛），情绪张力拉满。
