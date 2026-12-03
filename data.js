@@ -534,6 +534,18 @@ window.INSPIRATION_DATA = {
           src: "assets/008/shot_1_intro.png",
           label: "0:02 · 奈良樱花小鹿逆光开场，衬线+手写双层排版",
         },
+        {
+          src: "assets/008/shot_2_contrast.png",
+          label: "0:06 · Contrast：前景慢步老人 vs 高架疾驰电车",
+        },
+        {
+          src: "assets/008/shot_3_outside_in.png",
+          label: "0:23 · Outside In：先外部全貌看懂，再切船舱内部感受",
+        },
+        {
+          src: "assets/008/shot_4_human_touch.png",
+          label: "0:40 · Human Touch：前景虚化遮挡抓拍专注手艺人",
+        },
       ],
       shootingTips: [
         {
